@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU & German regulatory compliance records",
+  "description": "Normalized regulatory alerts from BaFin, EU Safety Gate, ESMA and EUR-Lex, plus a run summary.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Results",
+      "description": "Dataset items extracted in this run",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Per-source fetched/emitted counts for this run",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}
