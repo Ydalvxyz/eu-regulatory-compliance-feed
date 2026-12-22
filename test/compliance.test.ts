@@ -106,3 +106,50 @@ test("matchesFilters applies keyword and sinceDate filters accurately", () => {
   assert.equal(matchesFilters(rec, { sinceDate: "2026-12-20" }), false);
   assert.equal(normalizeDateToIso("18/12/2026"), "2026-12-18T00:00:00.000Z");
 });
+
+test("dataset_schema.json accepts live ComplianceRecord payloads with nullable optional fields", async () => {
+  const { readFileSync } = await import("node:fs");
+  const schemaUrl = new URL("../../.actor/dataset_schema.json", import.meta.url);
+  const schema = JSON.parse(readFileSync(schemaUrl, "utf8")) as {
+    fields: {
+      required?: string[];
+      properties: Record<string, { type: string | string[]; items?: { type: string } }>;
+    };
+  };
+
+  const minimalRss = `<?xml version="1.0" encoding="utf-8"?>
+  <rss version="2.0"><channel><title>BaFin</title>
+    <item>
+      <title>Minimal alert without pubDate or guid</title>
+      <link>https://www.bafin.de/test/minimal</link>
+      <description>Short summary.</description>
+    </item>
+  </channel></rss>`;
+
+  const samples = parseRssXml(minimalRss, RSS_FEEDS["bafin-warnings"], "2026-12-22T18:00:00.000Z");
+  assert.equal(samples.length, 1);
+  assert.equal(samples[0].publishedAt, null);
+  assert.equal(samples[0].referenceId, null);
+
+  for (const record of samples) {
+    const obj = record as unknown as Record<string, unknown>;
+    for (const req of schema.fields.required ?? []) {
+      assert.ok(req in obj && obj[req] !== undefined && obj[req] !== null, `Missing required field "${req}"`);
+    }
+    for (const [key, value] of Object.entries(obj)) {
+      const prop = schema.fields.properties[key];
+      assert.ok(prop, `Unexpected property "${key}" not defined in dataset_schema.json`);
+      const allowed = Array.isArray(prop.type) ? prop.type : [prop.type];
+      const actual = value === null ? "null" : Array.isArray(value) ? "array" : typeof value;
+      assert.ok(
+        allowed.includes(actual),
+        `Field "${key}" has runtime type "${actual}", but dataset_schema.json only allows ${JSON.stringify(allowed)}`
+      );
+      if (actual === "array" && prop.items?.type) {
+        for (const item of value as unknown[]) {
+          assert.equal(typeof item, prop.items.type, `Array item in "${key}" must be ${prop.items.type}`);
+        }
+      }
+    }
+  }
+});

@@ -1,7 +1,9 @@
 {
   "actorSpecification": 1,
   "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
+    "additionalProperties": true,
     "properties": {
       "recordId": {
         "type": "string",
@@ -40,11 +42,17 @@
         "description": "Official source URL"
       },
       "publishedAt": {
-        "type": "string",
+        "type": [
+          "string",
+          "null"
+        ],
         "description": "ISO-8601 publication timestamp or date"
       },
       "referenceId": {
-        "type": "string",
+        "type": [
+          "string",
+          "null"
+        ],
         "description": "Official case, document, or alert reference if available"
       },
       "categories": {

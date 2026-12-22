@@ -4,6 +4,8 @@ import { fetchSafetyGateSource } from "./sources/safetyGate.js";
 import { ALL_SOURCES, type ActorInput, type ComplianceRecord, type SourceId } from "./types.js";
 import { matchesFilters, safeCharge } from "./utils.js";
 
+const PUSH_BATCH_SIZE = 25;
+
 await Actor.init();
 
 try {
@@ -64,13 +66,19 @@ try {
   }
 
   // Sort newest first
-  collected.sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+  collected.sort((a, b) =>
+    String(b.publishedAt ?? "").localeCompare(String(a.publishedAt ?? ""))
+  );
 
   if (collected.length > 0) {
-    await Actor.pushData(collected);
+    for (let i = 0; i < collected.length; i += PUSH_BATCH_SIZE) {
+      const batch = collected.slice(i, i + PUSH_BATCH_SIZE);
+      await Actor.pushData(batch);
+    }
     const charge = await safeCharge("compliance-record-extracted", collected.length);
     log.info("Pushed compliance records to dataset", {
       totalEmitted: collected.length,
+      batches: Math.ceil(collected.length / PUSH_BATCH_SIZE),
       ppeCharged: charge.chargedCount,
       limitReached: charge.limitReached,
     });
@@ -85,6 +93,11 @@ try {
     totalEmitted: collected.length,
     sourceStats,
   });
-} finally {
+
   await Actor.exit();
+} catch (err) {
+  const message = err instanceof Error ? err.message : String(err);
+  const stack = err instanceof Error ? err.stack : undefined;
+  log.error("Actor run failed with unhandled error", { message, stack });
+  await Actor.fail(message);
 }
