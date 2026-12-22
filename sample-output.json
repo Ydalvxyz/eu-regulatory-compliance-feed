@@ -1,0 +1,224 @@
+[
+  {
+    "recordId": "bafin-warnings-451849ea735cf4d1",
+    "contentHash": "c9506ba12ac1fc70c4e51878be2df5f1cb06f267ef85eaa456898c751b38055e",
+    "source": "bafin-warnings",
+    "authority": "BaFin (Federal Financial Supervisory Authority)",
+    "jurisdiction": "DE",
+    "recordType": "consumer-warning",
+    "title": "grenkefactor(.)org: Bafin warnt vor Website und weist auf Identitätsmissbrauch hin",
+    "summary": "Die Finanzaufsicht Bafin warnt vor Angeboten auf der Website grenkefactor(.)org. Es besteht der Verdacht, dass die unbekannten Betreiber ohne Erlaubnis Finanzdienstleistungen anbieten.",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_22_grenkefactor_org.html",
+    "publishedAt": "2026-12-22T11:14:00.000Z",
+    "referenceId": null,
+    "categories": [],
+    "language": "de",
+    "metadata": {
+      "feedUrl": "https://www.bafin.de/DE/service/rss/_function/RSS_Warnmeldungen.xml?nn=150166",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "bafin-warnings-ec4cfc424090b28a",
+    "contentHash": "7b7bf5f8e7dde4793daa3ef9799d492d85260460f3c721c3065700297233236d",
+    "source": "bafin-warnings",
+    "authority": "BaFin (Federal Financial Supervisory Authority)",
+    "jurisdiction": "DE",
+    "recordType": "consumer-warning",
+    "title": "Bafin warnt vor Plattformreihe „KI-gestütztes Krypto-Trading entdecken - bis zu 950 € täglich möglich.“",
+    "summary": "Die Finanzaufsicht Bafin warnt vor einer Reihe nahezu identischer Websites. Nach Erkenntnissen der Bafin bieten die Betreiber auf den Websites ohne Erlaubnis Bankgeschäfte und/oder Kryptowerte-Dienstleistungen an. Die Betreiber der Websites werden nicht von der Bafin beaufsichtigt. Es handelt sich außerdem um einen Identitätsmissbrauch.",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_22_plattformreihe_ki_gestuetztes_krypto_trading.html",
+    "publishedAt": "2026-12-22T09:16:00.000Z",
+    "referenceId": null,
+    "categories": [],
+    "language": "de",
+    "metadata": {
+      "feedUrl": "https://www.bafin.de/DE/service/rss/_function/RSS_Warnmeldungen.xml?nn=150166",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "bafin-measures-2b39fd4961f60253",
+    "contentHash": "1aaadfdcd777548dc149065182aa9020640c48e675a1e88ef9728fbb32a11300",
+    "source": "bafin-measures",
+    "authority": "BaFin (Federal Financial Supervisory Authority)",
+    "jurisdiction": "DE",
+    "recordType": "supervisory-measure",
+    "title": "V-Bank AG: Bafin ordnet Mängelbeseitigung und zusätzliche Eigenmittelanforderungen an",
+    "summary": "Die V-Bank AG mit Sitz in München muss sicherstellen, dass ihre Geschäftsorganisation ordnungsgemäß ist. Zudem muss das Institut zusätzliche Eigenmittel vorhalten, bis die Mängel beseitigt sind. Das hat die Finanzaufsicht Bafin angeordnet.",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_12_22_v_bank_ag.html?cms_expanded=true",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "referenceId": null,
+    "categories": [],
+    "language": "de",
+    "metadata": {
+      "feedUrl": "https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml?nn=150166",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "eu-safety-gate-6ba85f24b19ab5b1",
+    "contentHash": "89ad6cf2808bd029085f7df5dcef8dc34aa25e304d89882096e8d669d7c87b42",
+    "source": "eu-safety-gate",
+    "authority": "European Commission — Safety Gate (RAPEX)",
+    "jurisdiction": "EU",
+    "recordType": "product-safety-alert",
+    "title": "Ligier Myli, JS50, JS60 — Injuries",
+    "summary": "The bolts securing the rear brake calliper brackets may not have been tightened correctly. This could impair braking performance and lead to a loss of vehicle control, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of two- or three-wheel vehicles and quadricycles. | Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 05/11/2026",
+    "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119670",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "referenceId": "SR/03681/26",
+    "categories": [
+      "Motor vehicles",
+      "Injuries"
+    ],
+    "language": "en",
+    "metadata": {
+      "weeklyReport": "Report-2026-50",
+      "product": "Quadricycle",
+      "brand": "Ligier",
+      "model": "e2*168/2013*00037*04, e2*168/2013*00037*05, e2*168/2013*00037*06, e2*168/2013*00043*04, e2*168/2013*00043*05",
+      "barcode": null,
+      "riskType": "Injuries",
+      "notifyingCountry": "France",
+      "countryOfOrigin": "France"
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "bafin-measures-8f8fe0f46a123334",
+    "contentHash": "57cb506759f3dbce92ebed57cb75c4afd31cd3be9a7e7e6fbaaef3c4448e5158",
+    "source": "bafin-measures",
+    "authority": "BaFin (Federal Financial Supervisory Authority)",
+    "jurisdiction": "DE",
+    "recordType": "supervisory-measure",
+    "title": "First Data GmbH: Bafin ordnet Mängelbeseitigung und Berichtspflichten an und bestellt Sonderbeauftragten",
+    "summary": "Die First Data GmbH muss Mängel in der Geldwäscheprävention abarbeiten und ihren Berichtpflichten nachkommen. Das hat die Finanzaufsicht Bafin angeordnet. Zudem hat sie einen Sonderbeauftragten bestellt, der die Umsetzung der Maßnahmen überwachen wird.",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_12_17_first_data_gmbh.html?cms_expanded=true",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "referenceId": null,
+    "categories": [],
+    "language": "de",
+    "metadata": {
+      "feedUrl": "https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml?nn=150166",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "eu-safety-gate-3c4339c44222917b",
+    "contentHash": "632b6e33997d310ca899f3ea573b676438bb5d31c5909426d7a2ed7b400d9b0e",
+    "source": "eu-safety-gate",
+    "authority": "European Commission — Safety Gate (RAPEX)",
+    "jurisdiction": "EU",
+    "recordType": "product-safety-alert",
+    "title": "Magnetic Bun — Choking",
+    "summary": "Due to its appearance, colour, form and shape, the charm can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it. The product does not comply with the General Product Safety Regulation nor with the European standard EN 71-1. | Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Recall of the product from end usersDate of entry into force: 19/10/2026",
+    "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119555",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "referenceId": "SR/03809/26",
+    "categories": [
+      "Decorative articles",
+      "Choking"
+    ],
+    "language": "en",
+    "metadata": {
+      "weeklyReport": "Report-2026-50",
+      "product": "Decorative bun",
+      "brand": null,
+      "model": "PS25532-1",
+      "barcode": "5069202553214",
+      "riskType": "Choking",
+      "notifyingCountry": "Malta",
+      "countryOfOrigin": "Unknown"
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "esma-09f9a38389b7053b",
+    "contentHash": "8bd396c865e236b7e19686084733e28d312e646c5137abec198de2f201e6430a",
+    "source": "esma",
+    "authority": "ESMA (European Securities and Markets Authority)",
+    "jurisdiction": "EU",
+    "recordType": "regulatory-update",
+    "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+    "summary": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal. The appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA). InterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to assess its criticality, and the ESAs’ calculation methodology. The Board of Appeal rejected all the grounds unanimously and upheld the ESAs’ decision in its entirety. It confirmed that Appellant’s services qualify as ICT services within the meaning of DORA, as it provides and continuously operates an essential component of the integrated systems through which ICT services are supplied. In addition, it confirmed that the ESAs correctly used the Registers of information as the primary and mandatory source of information to perform the criticality assessment and that InterXion met the relevant t",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+    "publishedAt": null,
+    "referenceId": null,
+    "categories": [],
+    "language": "en",
+    "metadata": {
+      "feedUrl": "https://www.esma.europa.eu/rss.xml",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "esma-2c47e2eb6f237d58",
+    "contentHash": "ae81a18eb1ba64a04cac2b1ef05355ffb010b3c24bdfd8dc793ac7d2e1ddb55d",
+    "source": "esma",
+    "authority": "ESMA (European Securities and Markets Authority)",
+    "jurisdiction": "EU",
+    "recordType": "regulatory-update",
+    "title": "ESMA publishes updated guidance on MiFIR transparency requirements",
+    "summary": "ESMA publishes updated guidance on MiFIR transparency requirements 21 December 2026 Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an updated version of its Manual on pre-trade and post-trade transparency , providing additional guidance on the revised Markets in Financial Instruments Regulation (MiFIR) transparency framework for derivatives and the requirements applicable to consolidated tape providers (CTPs). The update covers several areas, including derivatives transparency, the equity consolidated tape, the aggregation of post-trade reports, and CTP input and output data. This guidance will facilitate the implementation of the revised MiFIR framework and promote consistent reporting and transparency on data across the EU. This document makes available most of the existing requirements and clarifications in one single place, &nbsp;contributing to ESMA's Simplification and Burden Reduction (SBR) priority. The Manual will continue to be updated on a regular basis to reflect regulatory developments and provide further clarifications where needed. &nbsp; Further information: Cristina Bonillo Olivares Senior Communications Officer Contact for press 21/12/2026 ESMA74-2134169708-6870 Manual on post-trade transparency under MiFID II/ MiFIR",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+    "publishedAt": null,
+    "referenceId": null,
+    "categories": [],
+    "language": "en",
+    "metadata": {
+      "feedUrl": "https://www.esma.europa.eu/rss.xml",
+      "guid": null
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "eur-lex-76fd5f034339c19d",
+    "contentHash": "fe1a4e1a53d467a801f012ea9f762bbb47c80037d526ebeed3172e642ced11f4",
+    "source": "eur-lex",
+    "authority": "EUR-Lex (European Commission Legislative Proposals)",
+    "jurisdiction": "EU",
+    "recordType": "legislative-proposal",
+    "title": "CELEX:52026PC0669: Proposal for a COUNCIL DECISION on the position to be adopted, on behalf of the European Union, within the EEA Joint Committee concerning an amendment to Annex IX (Financial services) to the EEA Agreement (EMIR CCP L2)",
+    "summary": "",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026PC0669",
+    "publishedAt": null,
+    "referenceId": "CELEX:52026PC0669",
+    "categories": [
+      "Lex Alerts"
+    ],
+    "language": "en",
+    "metadata": {
+      "feedUrl": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=161",
+      "guid": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:5d671611-f976-11f1-b38b-01aa75ed71a1"
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  },
+  {
+    "recordId": "eur-lex-d7a550d16fb28d12",
+    "contentHash": "88d250f9438137f735b4eaa6f2c2a5735c08cd486fb0c5651d8a86488037470a",
+    "source": "eur-lex",
+    "authority": "EUR-Lex (European Commission Legislative Proposals)",
+    "jurisdiction": "EU",
+    "recordType": "legislative-proposal",
+    "title": "CELEX:52026PC1162: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the circular economy",
+    "summary": "",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026PC1162",
+    "publishedAt": null,
+    "referenceId": "CELEX:52026PC1162",
+    "categories": [
+      "Lex Alerts"
+    ],
+    "language": "en",
+    "metadata": {
+      "feedUrl": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=161",
+      "guid": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:30f55e0e-f92c-11f1-b38b-01aa75ed71a1"
+    },
+    "scrapedAt": "2026-12-22T18:47:18.573Z"
+  }
+]

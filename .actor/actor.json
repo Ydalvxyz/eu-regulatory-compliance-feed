@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-regulatory-compliance-feed",
+  "title": "EU & German Regulatory Compliance Diff Feed (BaFin, Safety Gate, ESMA, EUR-Lex)",
+  "description": "Extracts structured, machine-readable regulatory alerts, enforcement notices, product recalls, and EU legislative proposals from official European & German public feeds with deterministic SHA-256 hashes for compliance diff tracking.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "ts-empty"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

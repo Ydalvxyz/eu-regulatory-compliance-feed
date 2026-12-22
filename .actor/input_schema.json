@@ -1,0 +1,78 @@
+{
+  "title": "EU & German Regulatory Compliance Feed Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sources": {
+      "title": "Regulatory Sources",
+      "type": "array",
+      "description": "Official EU & German regulatory feeds to monitor.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "bafin-warnings",
+          "bafin-measures",
+          "eu-safety-gate",
+          "esma",
+          "eur-lex"
+        ],
+        "enumTitles": [
+          "BaFin Consumer Warnings (Germany)",
+          "BaFin Enforcement & Supervisory Measures (Germany)",
+          "EU Safety Gate / RAPEX Product Safety Alerts (EC)",
+          "ESMA Securities & Markets Authority (EU)",
+          "EUR-Lex European Commission Proposals (EU)"
+        ]
+      },
+      "default": [
+        "bafin-warnings",
+        "bafin-measures",
+        "eu-safety-gate",
+        "esma",
+        "eur-lex"
+      ]
+    },
+    "keywords": {
+      "title": "Keyword Filter",
+      "type": "array",
+      "description": "Optional case-insensitive keywords. If provided, only records matching at least one keyword in title, summary, category, or metadata are returned.",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "sinceDate": {
+      "title": "Published Since (ISO Date)",
+      "type": "string",
+      "description": "Optional ISO date filter (YYYY-MM-DD). Only records published on or after this date are returned.",
+      "editor": "textfield",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "maxItems": {
+      "title": "Max Records Total",
+      "type": "integer",
+      "description": "Maximum total records to extract across all selected sources.",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 100
+    },
+    "maxItemsPerSource": {
+      "title": "Max Records Per Source",
+      "type": "integer",
+      "description": "Optional cap per source so no single feed dominates the dataset.",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 20
+    },
+    "safetyGateWeeks": {
+      "title": "EU Safety Gate Weekly Reports",
+      "type": "integer",
+      "description": "Number of most recent weekly RAPEX reports to parse (1–4).",
+      "minimum": 1,
+      "maximum": 4,
+      "default": 1
+    }
+  }
+}

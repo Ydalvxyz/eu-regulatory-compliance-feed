@@ -1,0 +1,25 @@
+{
+  "name": "eu-regulatory-compliance-feed",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Pay-Per-Event Actor monitoring official EU & German regulatory compliance feeds (BaFin, EU Safety Gate / RAPEX, ESMA, EUR-Lex) with deterministic SHA-256 diff hashes.",
+  "author": "OrbitGuard Labs <dev@orbitguard-labs.example>",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node dist/src/main.js",
+    "build": "tsc",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start:dev": "tsc && node dist/src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

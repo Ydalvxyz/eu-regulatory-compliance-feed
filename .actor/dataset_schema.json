@@ -1,0 +1,132 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "recordId": {
+        "type": "string",
+        "description": "Deterministic stable record identifier"
+      },
+      "contentHash": {
+        "type": "string",
+        "description": "SHA-256 hash of normalized record content for diff tracking"
+      },
+      "source": {
+        "type": "string",
+        "description": "Source key (bafin-warnings, bafin-measures, eu-safety-gate, esma, eur-lex)"
+      },
+      "authority": {
+        "type": "string",
+        "description": "Issuing regulatory authority"
+      },
+      "jurisdiction": {
+        "type": "string",
+        "description": "Jurisdiction code (DE or EU)"
+      },
+      "recordType": {
+        "type": "string",
+        "description": "Category of compliance record"
+      },
+      "title": {
+        "type": "string",
+        "description": "Headline or alert title"
+      },
+      "summary": {
+        "type": "string",
+        "description": "Cleaned plain-text summary or risk description"
+      },
+      "url": {
+        "type": "string",
+        "description": "Official source URL"
+      },
+      "publishedAt": {
+        "type": "string",
+        "description": "ISO-8601 publication timestamp or date"
+      },
+      "referenceId": {
+        "type": "string",
+        "description": "Official case, document, or alert reference if available"
+      },
+      "categories": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "language": {
+        "type": "string"
+      },
+      "metadata": {
+        "type": "object"
+      },
+      "scrapedAt": {
+        "type": "string",
+        "description": "ISO-8601 extraction timestamp"
+      }
+    },
+    "required": [
+      "recordId",
+      "contentHash",
+      "source",
+      "authority",
+      "jurisdiction",
+      "title",
+      "url",
+      "scrapedAt"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Compliance Feed Overview",
+      "transformation": {
+        "fields": [
+          "publishedAt",
+          "jurisdiction",
+          "authority",
+          "recordType",
+          "title",
+          "referenceId",
+          "url",
+          "contentHash"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "publishedAt": {
+            "label": "Published",
+            "format": "date"
+          },
+          "jurisdiction": {
+            "label": "Jurisdiction",
+            "format": "text"
+          },
+          "authority": {
+            "label": "Authority",
+            "format": "text"
+          },
+          "recordType": {
+            "label": "Type",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "referenceId": {
+            "label": "Reference",
+            "format": "text"
+          },
+          "url": {
+            "label": "Source URL",
+            "format": "link"
+          },
+          "contentHash": {
+            "label": "SHA-256 Diff Hash",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}
